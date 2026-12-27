@@ -107,8 +107,53 @@
     href="definitions/spacer.css" />
   <script defer
     src="definitions/spacer.js"></script>
-  <script
-    type="application/ld+json">{"url":"https://www.fineartnori.com","name":"Abstract Fine Art by Noriyoshi Makino","@context":"http://schema.org","@type":"WebSite"}</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.fineartnori.com/#website",
+        "url": "https://www.fineartnori.com/",
+        "name": "Abstract Fine Art by Noriyoshi Makino",
+        "alternateName": "牧野敬義",
+        "about": {
+          "@id": "https://www.fineartnori.com/#artist"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.fineartnori.com/#artist",
+        "name": "Noriyoshi Makino",
+        "alternateName": "牧野敬義",
+        "birthDate": "1912",
+        "deathDate": "1990",
+        "birthPlace": {
+          "@type": "Place",
+          "name": "Tottori Prefecture, Japan"
+        },
+        "nationality": "Japanese",
+        "jobTitle": "Abstract Painter",
+        "description": "Japanese abstract painter (1912–1990) known for expressive lines, rhythmic compositions, and 20th-century modernist works exhibited in Tokyo, New York, Hong Kong, Seoul, Taipei, and Eidsvoll, Norway.",
+        "url": "https://www.fineartnori.com/about.html",
+        "memberOf": [
+          {
+            "@type": "Organization",
+            "name": "Asian Art Association"
+          },
+          {
+            "@type": "Organization",
+            "name": "Souju Art Association"
+          }
+        ],
+        "award": [
+          "Asia Association Grand Prize",
+          "Asia Suiboku Art Prize"
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" type="text/css"
     href="../static1.squarespace.com/static/versioned-site-css/61cadc7ecece9f4a7133ee92/27/5c5a519771c10ba3470d8101/61cadc7fcece9f4a7133eece/1717/site.css" />
   <script>Static.COOKIE_BANNER_CAPABLE = true;</script>
